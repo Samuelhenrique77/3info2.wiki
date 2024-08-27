@@ -25,3 +25,6 @@ Se tiver dúvidas ou precisar de mais informações, entre em contato com nossa 
 Obrigado por apoiar a causa da acessibilidade. Com sua ajuda, podemos construir um futuro mais inclusivo para todos!
 
 
+| ID  | Descrição |Entrada| Saída |Pré-Condições|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| FR-01  | Cadastro de Usuário  |Nome, Email, Senha|Conta de usuário criada |O sistema deve estar Online|
