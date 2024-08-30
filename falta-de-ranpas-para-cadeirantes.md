@@ -27,4 +27,4 @@ Obrigado por apoiar a causa da acessibilidade. Com sua ajuda, podemos construir 
 
 | ID  | Descrição |Entrada| Saída |Pré-Condições|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| FR-01  | Cadastro de Usuário  |Nome, Email, Senha|Conta de usuário criada |O sistema deve estar Online|
+| FR-01  | Cadastro de Usuário  |Nome, E-mail, Senha |Conta de usuário criada |O sistema deve estar Online|
