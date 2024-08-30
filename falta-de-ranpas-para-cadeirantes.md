@@ -29,3 +29,6 @@ Obrigado por apoiar a causa da acessibilidade. Com sua ajuda, podemos construir 
 | ------------- | ------------- | ------------- | ------------- |
 | FR-01  | Cadastro de Usuário  |Nome, E-mail, Senha |Conta de usuário criada |
 | FR-02  | LOGIN |Usuário e  Senha |tela início do sistema |
+criar uma tabela com os requisitos Não Funcionais do sistema utilize o exemplo abaixo como base.
+Tipo | Descrição |
+Segurança|Senha forte
