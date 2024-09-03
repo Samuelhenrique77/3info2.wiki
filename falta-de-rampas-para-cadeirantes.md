@@ -35,7 +35,7 @@ Segurança| Senha forte
 |<html>|
 |<body>|
 |<!--StartFragment--><h3>Tabela de Requisitos para o Sistema de Rampas para Cadeirantes</h3>|
-|Tipo de Requisito | Descrição|
+|Tipo de Requisito | Descrição| Entrada| saída|
 |<html>|
 |<body>|
 <!--StartFragment--><h3>Tabela de Requisitos para o Sistema de Rampas para Cadeirantes</h3>
