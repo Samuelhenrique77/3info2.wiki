@@ -51,4 +51,4 @@ Não Funcionais |  
 Usabilidade | A interface do sistema deve ser intuitiva e fácil de usar para garantir que todos os usuários possam reportar e localizar rampas sem dificuldades.|
 Performance | O sistema deve ser capaz de processar e exibir informações em tempo real com baixo tempo de latência.|
 Escalabilidade | O sistema deve ser escalável para lidar com um grande número de usuários e dados em diferentes regiões.|
-|<--!-->|
+
