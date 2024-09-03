@@ -36,7 +36,7 @@ Segurança| Senha forte
 |<body>|
 |<!--StartFragment--><h3>Tabela de Requisitos para o Sistema de Rampas para Cadeirantes</h3>|
 |Tipo de Requisito | Descrição|
--- | --
+
 Funcionais |  
 |Identificação | O sistema deve permitir que usuários identifiquem locais onde a instalação de rampas é necessária.|
 |Localização | O sistema deve exibir a localização das rampas existentes e sugerir locais para novas rampas.|
