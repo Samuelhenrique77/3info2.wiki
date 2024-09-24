@@ -6,7 +6,9 @@ Facilitar a vida de pessoas deficientes.
 pessoas deficientes físicas.
 4-O projeto se refere a (1)site,(2) sistema ou (3) aplicativo? ou todos?
 todos.
-5-A empresa possui marca ou Manual de identidade visual?
+5-A empresa possui marca ou Manual de identidade visual?Sim, a Ottobock possui uma identidade visual bem definida, focada no empoderamento e em narrativas centradas no ser humano. Os elementos da marca incluem o uso consistente de logotipos, cores, tipografia e layouts que refletem um design moderno, inovador e vibrante. As diretrizes de design da Ottobock destacam a criação de histórias emocionalmente envolventes, utilizando luz quente e uma paleta completa de cores para retratar os usuários em situações autênticas e cheias de vida.
+
+A identidade visual segue uma abordagem sistemática para manter a consistência em todos os pontos de contato, utilizando princípios de layout baseados em proporções e um sistema de grade flexível. Isso garante que os elementos principais da mensagem sejam comunicados de forma eficaz, mantendo uma aparência dinâmica.
 
 6- Qual o objetivo do projeto?
 ajudar pessoas deficientes a se locomover com a sociedade.
