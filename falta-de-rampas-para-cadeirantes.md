@@ -20,7 +20,7 @@ Participe:
 Cada contribuição sua é valiosa para tornar nossa comunidade mais acessível. Juntos, podemos fazer a diferença e garantir que todos tenham acesso pleno aos espaços públicos e privados. Navegue pelo nosso site para saber mais sobre como você pode ajudar e ver as atualizações sobre os locais que foram modificados em resposta às denúncias.
 
 Contato:
-Se tiver dúvidas ou precisar de mais informações, entre em contato com nossa equipe através do e-mail contato@acessoja.org.br ou pelo telefone (35) 9876-54321. Estamos aqui para ajudar e ouvir suas sugestões!
+Se tiver dúvidas ou precisar de mais informações, entre em contato com nossa equipe através do e-mail contato@acessoja.org.br ou pelo telefone (35) 12345-6789. Estamos aqui para ajudar e ouvir suas sugestões!
 
 Obrigado por apoiar a causa da acessibilidade. Com sua ajuda, podemos construir um futuro mais inclusivo para todos!
 
